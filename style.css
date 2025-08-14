@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #e0f7ea;
+  color: #004d40;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header, footer {
+  text-align: center;
+  background-color: #00796b;
+  color: white;
+  padding: 1rem 0;
+}
+
+h1 {
+  margin: 0;
+}
+
+.hidden {
+  display: none;
+}
+
+section {
+  padding: 1rem;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.target, .draggable {
+  border: 2px solid #004d40;
+  border-radius: 8px;
+  padding: 0.8rem;
+  margin: 0.5rem;
+  min-width: 200px;
+  cursor: grab;
+  background-color: #b2dfdb;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.target:hover:not(.correct) {
+  background-color: #a7d7c8;
+  cursor: pointer;
+}
+
+.target.correct {
+  background-color: #388e3c;
+  color: white;
+  cursor: default;
+  box-shadow: 0 0 10px #66bb6a;
+}
+
+.draggable.correct {
+  background-color: #66bb6a;
+  color: white;
+  cursor: default;
+  box-shadow: 0 0 10px #4caf50;
+}
+
+.draggable.incorrect {
+  background-color: #e57373;
+  color: white;
+  box-shadow: 0 0 10px #f44336;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  margin: 0.5rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #00796b;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: #004d40;
+  transform: scale(1.05);
+}
+
+#score-container {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
